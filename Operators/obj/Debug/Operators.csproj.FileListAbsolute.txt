@@ -1,0 +1,10 @@
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\bin\Debug\Operators.exe.config
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\bin\Debug\Operators.exe
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\bin\Debug\Operators.pdb
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.csproj.AssemblyReference.cache
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.Properties.Resources.resources
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.csproj.GenerateResource.cache
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.csproj.CoreCompileInputs.cache
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.exe
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.pdb
+C:\Users\Abdikarim D.Jama\Desktop\Operators\Operators\obj\Debug\Operators.btnCalculate2.resources
